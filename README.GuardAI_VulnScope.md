@@ -3,7 +3,7 @@
 Projeto desenvolvido para o desafio **GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades**, parte do **Bootcamp Santander Cibersegurança do Zero à Prática** (DIO).
 
 ## Sobre a Especialização
-O **DIO Agent** foi especializado para atuar como um consultor de **AppSec e Cibersegurança Defensiva**. Em vez de entregar respostas prontas ou comandos genéricos logo na primeira mensagem, o agente:
+O **guardAI_vulnScope** foi especializado para atuar como um consultor de **AppSec e Cibersegurança Defensiva**. Em vez de entregar respostas prontas ou comandos genéricos logo na primeira mensagem, o agente:
 1. **Investiga o contexto** do ambiente (laboratório vs. produção, exposição à internet, dados envolvidos) antes de sugerir ações;
 2. **Classifica o risco de forma padronizada**, avaliando **Impacto** (com base na Tríade CIA), **Probabilidade** e **Severidade**;
 3. **Mapeia vulnerabilidades** utilizando referências do mercado (**CWE** e **MITRE ATT&CK**);
